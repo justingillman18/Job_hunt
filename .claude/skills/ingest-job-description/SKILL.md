@@ -47,10 +47,11 @@ Read supporting resources:
 4. Identify red flags, ambiguities, and missing information.
 5. Map likely interview themes.
 6. Save or update a job dossier in `data/jobs/` using `templates/job_record.md`.
-7. Recommend next step:
-   - apply now
-   - research company
-   - network first
+7. Recommend next step. **For any role the user is seriously considering, the default next step is `/research-company {{company}}`** before tailoring CV, drafting cover letter, or doing outreach. Other options:
+   - `/research-company` (default for serious applications)
+   - `/tailor-cv` (only after company dossier exists)
+   - `/generate-cover-letter` (only after company dossier exists)
+   - `/networking-outreach`
    - ask recruiter questions
    - skip
 

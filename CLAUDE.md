@@ -21,11 +21,17 @@ Never invent or exaggerate the user's experience. When tailoring CVs, cover lett
 1. `/setup-profile` to create or refresh the user's career profile.
 2. `/research-jobs` to find and rank suitable roles.
 3. `/ingest-job-description` to extract requirements from a job description.
-4. `/tailor-cv` to create a truthful targeted CV.
-5. `/generate-cover-letter` if the application requires one.
-6. `/application-tracker` to record every status and next action.
-7. `/interview-training` once interview signals appear.
-8. `/weekly-job-search-review` to review pipeline quality.
+4. `/research-company` to build the company dossier - REQUIRED before tailoring CV, drafting cover letter, or interview prep for any serious application.
+5. `/tailor-cv` to create a truthful targeted CV.
+6. `/generate-cover-letter` if the application requires one.
+7. `/application-tracker` to record every status and next action.
+8. `/networking-outreach` for personalized outreach grounded in the company dossier.
+9. `/interview-training` once interview signals appear - refreshes the company dossier first if stale.
+10. `/weekly-job-search-review` to review pipeline quality.
+
+## Company-specific preparation rule
+
+The user's biggest interview risk is generic answers. Every CV, cover letter, outreach message, and interview answer must reference at least one specific, verifiable fact about the target company - traceable to `data/company_research/{company}.md`. If the dossier is missing or stale (older than 7 days for an upcoming interview), refresh it before producing materials.
 
 ## Data folders
 
