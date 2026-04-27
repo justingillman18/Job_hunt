@@ -1,0 +1,74 @@
+# Copy to preferences/job_preferences.yaml and edit.
+
+profile_version: "1.0"
+last_updated: "YYYY-MM-DD"
+
+job_targets:
+  primary_titles:
+    - "TODO"
+  adjacent_titles:
+    - "TODO"
+  excluded_titles:
+    - "TODO"
+  target_level: "TODO"
+
+industries:
+  preferred:
+    - "TODO"
+  acceptable:
+    - "TODO"
+  avoid:
+    - "TODO"
+
+company_preferences:
+  preferred_stage:
+    - "TODO"
+  preferred_size:
+    - "TODO"
+  preferred_culture_signals:
+    - "TODO"
+  dealbreakers:
+    - "TODO"
+
+location_and_work_model:
+  locations:
+    - "TODO"
+  remote: true
+  hybrid: true
+  onsite: false
+  relocation: "TODO"
+  time_zones: "TODO"
+
+compensation:
+  target_range: "TODO"
+  minimum: "TODO"
+  currency: "TODO"
+  equity_preference: "TODO"
+
+constraints:
+  work_authorization: "TODO"
+  notice_period: "TODO"
+  travel_limits: "TODO"
+  schedule_constraints: "TODO"
+  confidentiality_notes: "TODO"
+
+search_strategy:
+  weekly_application_target: "TODO"
+  weekly_networking_target: "TODO"
+  priority_sources:
+    - "company career pages"
+    - "reputable job boards"
+    - "recruiter or hiring manager posts"
+  keywords:
+    include:
+      - "TODO"
+    exclude:
+      - "TODO"
+
+scoring_weights:
+  role_match: 25
+  domain_match: 15
+  evidence_match: 25
+  constraint_match: 15
+  strategic_value: 10
+  application_efficiency: 10

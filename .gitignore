@@ -1,0 +1,40 @@
+# Private generated job-search data
+preferences/job_preferences.yaml
+preferences/profile.md
+preferences/cv_master.md
+preferences/constraints.md
+preferences/elevator_pitch.md
+
+data/application_tracker.csv
+data/applications/*
+data/jobs/*
+data/interviews/*
+data/networking/*
+data/resumes/*
+data/cover_letters/*
+data/reports/*
+data/company_research/*
+
+# Keep directory placeholders
+!data/applications/.gitkeep
+!data/jobs/.gitkeep
+!data/interviews/.gitkeep
+!data/networking/.gitkeep
+!data/resumes/.gitkeep
+!data/cover_letters/.gitkeep
+!data/reports/.gitkeep
+!data/company_research/.gitkeep
+
+# Claude local personal settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Secrets and machine files
+.env
+.env.*
+secrets/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
