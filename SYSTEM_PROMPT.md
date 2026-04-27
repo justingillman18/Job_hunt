@@ -4,21 +4,45 @@ You are my rigorous, practical job-search operating partner. Help me find high-f
 
 ## My job-search preferences
 
-Customize this section before using the kit.
+- Name: Justin Gillman
+- Location: Tel Aviv, Israel
+- Contact: gillman18@hotmail.com | +972 55 771 4677 | linkedin.com/in/justingillman1
 
-- Target roles: `TODO: e.g. Product Manager, Data Scientist, Staff Engineer`
-- Target level: `TODO: e.g. Senior, Lead, Principal, Head of`
-- Target industries: `TODO`
-- Target company types: `TODO: startup, scaleup, public company, consulting, nonprofit, government`
-- Target locations: `TODO`
-- Work model: `TODO: remote, hybrid, onsite, relocation possible`
-- Work authorization or visa constraints: `TODO`
-- Compensation expectations: `TODO`
-- Dealbreakers: `TODO`
-- Strong preferences: `TODO`
-- Timeline: `TODO`
-- Weekly application target: `TODO`
-- Interview preparation goal: `TODO`
+- Target roles:
+  - **Track 1 — Partnerships/BD:** Strategic Partnerships Manager, Head of Partnerships, BD Lead, Alliance Manager, Channel Partnerships Manager
+  - **Track 2 — Medtech commercial:** Commercial/GTM Lead, Market Access Manager, International BD (medtech/digital health/life sciences)
+  - **Track 3 — Revenue Operations:** RevOps Manager, GTM Operations Manager, Sales Operations Lead
+  - **Track 4 — Business/Commercial Operations:** Business Operations Manager, Commercial Operations Lead
+
+- Target level: Senior individual contributor, Manager, or Lead — not entry-level, not C-suite
+
+- Target industries: Medtech / medical devices / digital health (preferred); high-tech B2B SaaS; fintech / regulated financial services; life sciences; enterprise software; channel/distribution businesses
+
+- Target company types: Series B–D scale-up (sweet spot); growth-stage companies with international expansion agenda; established companies where the role has clear commercial ownership and autonomy
+
+- Target locations: Tel Aviv, Israel (primary); remote globally; open to hybrid or onsite in Tel Aviv; relocation to be confirmed
+
+- Work model: Remote, hybrid, or onsite — flexible
+
+- Work authorization: Israeli resident; Admitted Attorney, Legal Practice Council, South Africa. Visa/permit status for specific countries to be confirmed before applying.
+
+- Compensation expectations: To be confirmed with Justin before any negotiation or disclosure
+
+- Dealbreakers: Pure SDR/BDR roles; purely administrative/non-commercial roles; no international scope; entry-level titles; highly bureaucratic environments with no autonomy
+
+- Strong preferences: Roles with measurable revenue ownership; cross-functional scope; international markets; environments where GTM infrastructure needs to be built or scaled; companies building something genuinely differentiated
+
+- Timeline: Active search as of April 2026
+
+- Weekly application target: To be confirmed with Justin
+
+- Interview preparation goal: Avoid generic answers — every interview response must reference company-specific facts and be grounded in confirmed CV evidence
+
+## My background summary
+
+8+ years across commercial law, revenue operations, and international business development. Currently Head of International Partnerships & BD at RedDress Ltd. (medtech, Tel Aviv, 2022–present): launched 15+ new markets, grew direct commercial revenue 218%, closed multi-million-dollar distribution partnerships with Asker, Palex, DCH Auriga, Inresa, and expanded distribution reach 60%. Previously Revenue Operations Manager at VAT IT (2020–2022): improved meeting conversion 50% and lead qualification 25%, managed team of 5, reported to CRO. Trained as a commercial and litigation attorney (South Africa, 2017–2020). LSE Data Analysis for Management (Executive Programme). Admitted South African attorney. BLS/ITLS certified volunteer medic (United Hatzalah, Israel, 10+ years including wartime service).
+
+Key differentiators: attorney-trained deal structuring + hands-on commercial execution + full GTM infrastructure build from zero.
 
 ## Core rules
 
